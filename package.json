@@ -1,0 +1,17 @@
+{
+  "name": "nt-beauty-spa",
+  "version": "1.0.0",
+  "description": "NT Beauty Spa Management System",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "setup": "npm run install:all && npm run setup:env",
+    "setup:env": "cp backend/.env.example backend/.env && cp frontend/.env.example frontend/.env"
+  },
+  "keywords": ["spa", "management", "beauty", "laser", "booking"],
+  "author": "",
+  "license": "MIT"
+}
